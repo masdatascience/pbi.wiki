@@ -12,7 +12,7 @@ __1.2. Reconocimiento base de datos__
 
 Ingreso al entorno de base de datos, para hacer consulta y sensibilizarnos de los datos a usarse
 
-__1.3. Ingreso a Power BI y cargar tablas_
+__1.3. Ingreso a Power BI y cargar tablas__
 
 Se ingresará power BI y se seleccionará la opción obtener datos, luego de esto se selecciona el conector SQL server, se seleciona la base de datos indicada y las tablas DimCustomer, DimDate, DimProduct, DimPromotion, DimSalesReason, DimSalesTerritory, FacInternetSales, FactInternetSalesReason
 
@@ -58,7 +58,7 @@ __3.4. Crear un Filtro__
 Crearle a la consulta anterior un filtro por los tipos de promociones existentes (Dimpromotion[EnglishPromotionName])__
 
 
-__3.5  Crear una pestaña __
+__3.5  Crear una pestaña__
 
 Se genera una nueva pestaña para visualizar el detalle de los clientes
 
