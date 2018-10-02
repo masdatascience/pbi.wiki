@@ -74,5 +74,7 @@ __3.8. Crear filtro de Países__
 Crear un objeto de filtro de paises, usando el campo DimSalesTerritory[SalesTerritoryCountry]
 
 
+***
+
 
 *Recomendación: el archivo exportado guardelo, ya que se usará como insumo para análisis a nivel de minería, este archivo desde un pbix nuevo se importa y quedará visible como una tabla de consulta*  
