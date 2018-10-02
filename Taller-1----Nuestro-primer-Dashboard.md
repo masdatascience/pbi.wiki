@@ -1,5 +1,6 @@
 # TALLER 1 
-MODELAMIENTO BASICO DE LAS VENTAS POR CLIENTE, ARTICULO Y SU UBICACION GEOGRAFICA
+Creando nuestro primer Dashboard
+![](https://raw.githubusercontent.com/masdatascience/R/master/Imagenes/PBI/resultado_taller_1.PNG)
 
 ### 1. Entorno del Data Warehouse
 
@@ -68,7 +69,9 @@ Crear una tabla con todas las caracteristicas demograficas del cliente, incluido
 
 __3.7. Exportar la tabla anterior__
 
-__3.8. Crear filtro de Países  (DimSalesTerritory[SalesTerritoryCountry])__
+__3.8. Crear filtro de Países__
+
+Crear un objeto de filtro de paises, usando el campo DimSalesTerritory[SalesTerritoryCountry]
 
 
 
