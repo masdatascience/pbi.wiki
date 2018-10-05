@@ -29,43 +29,62 @@ __1.6. Formato de las formulas__
 Cantidad, venta y costo se definen como numero entero, para esto se debe resaltar cada una de esta formulas, clic en __Modelando__ del menu, luego clic en la opción de Formato, se escoge __número entero__, sin decimales y clic en el separador de miles.
 Margen se define como un decimal, misma ruta, se selecciona __porcentaje__ y se coloca un decimal
 
-__1.7. Filtro de Promociones__ 
+
+***
+## 2. Creación de Filtros y tacometro
+
+![](https://github.com/masdatascience/R/blob/master/Imagenes/PBI/Resultados_Taller_2_1.PNG?raw=true)
+
+
+__2.1. Filtro de Promociones__ 
 En modo diseño, se arrastra el visualizador __Slicer__ al lienzo en blanco, luego de la tabla de Promociones, se arrastra el campo llamado __nombre promoción en ingles__, a la opción celda de los parámetros que se encuentran en la parte inferior de los visualizadores
 
-__1.8. Filtro de Años__
+__2.2. Filtro de Años__
 Mismo proceso anterior con el __Slicer__, el campo que se arrastra es el de la __fecha de la orden__ de la tabla Ventas __(Ventas[orderdate])__
 
-__1.9. Filtro de Estado Civil__
+__2.3. Filtro de Estado Civil__
 Mismo proceso con el __Slicer__, el campo que se arrastra es __(Clientes[maritalstatus])__, de la tabla Clientes
 
-__1.10. Filtro de Numero de Hijos__
+__2.4. Filtro de Numero de Hijos__
 Mismo proceso con el __Slicer__, el campo que se arrastra es __(Clientes[totalchildren])__, de la tabla Clientes
 
-__1.11. Tacómetro para el Análisis del Margen__
+__2.5. Tacómetro para el Análisis del Margen__
 Se arrastra al lienzo, el visualizador llamado __Gauge__, luego de la tabla Indicadores se arrastra la formula del Margen al campo Valor de los parámetros
 
-__1.12. Gráfico de Lineas para Analizar la demanda de las bicicletas por color y el género de los clientes__
+__2.6. Gráfico de Lineas para Analizar la demanda de las bicicletas por color y el género de los clientes__
 Se arrastra al lienzo, el visualizador llamado __Line chart__, definiéndose así: Axis=(productos[color]), Legend=(clientes[gender]) y en Values=(indicadores[sales])
 
-__1.13. Gráfico de Dispersión para evaluar la venta por país, haciendo relación entre el costo, la venta y el margen__
+***
+## 3. Creación de Gráficos de concentración y distribución
+
+![](https://github.com/masdatascience/R/blob/master/Imagenes/PBI/Resultados_Taller_2_2.PNG?raw=true)
+
+
+__2.1. Gráfico de Dispersión para evaluar la venta por país, haciendo relación entre el costo, la venta y el margen__
 Se arrastra al lienzo, el visualizador llamado __Scatter chart__, parametrizandose de la siguiente forma: Legend=(paises[salesterritorycountry]), X Axis= (indicadores[margin]), Y Axis= (indicadores[sales]) y en Size=(indicadores[cost])
 En la opción de __Analitica__, se habilita una linea constante con un valor de 0.409 para el eje X (valor porcentaje mínimo de rentabilidad); se habilita una linea constante en el eje Y con un valor de 1500000 (valor de venta minima)
 
-__1.14. Gráfico de Concentración de las ventas por nivel de Educación y Ocupación de los clientes__
+__3.2. Gráfico de Concentración de las ventas por nivel de Educación y Ocupación de los clientes__
 Se arrastra al lienzo, el visualizador llamado __Treemap__, definiéndose así: group=(clientes[englisheducation]) y debajo de este campo se arrastra (clientes[englishoccupation]); Value=(indicadores[sales])
 Este gráfico permite hacer drill down, primero sobre el nivel educativo y dentro de este que ocupación tienen los clientes
 
-__1.15. Gráfico de Torta para analizar las ventas por ocupación__
+__3.3. Gráfico de Torta para analizar las ventas por ocupación__
 Se arrastra al lienzo, el visualizador llamado __pie char__, definiéndose así: (clientes[englishoccupation]) y Value=(indicadores[sales])
 
-__1.16. Gráfico de barras para analizar la tendencia del margen periódicamente__
+***
+## 4. Análisis de tendencias y desviaciones
+
+![](https://github.com/masdatascience/R/blob/master/Imagenes/PBI/Resultados_Taller_2_3.PNG?raw=true)
+
+
+__4.1. Gráfico de barras para analizar la tendencia del margen periódicamente__
 Se arrastra al lienzo, el visualizador llamado __lined and clustered column chart__, definiéndose así: Shared Axis:(ventas(dateorder)), Column Values=(indicadores[sales]) y Line Values=(indicadores[margin])
 
-__1.17. Matriz Navegable para analizar las ventas y su margen desde el país hasta el articulo vendido__
+__4.2. Matriz Navegable para analizar las ventas y su margen desde el país hasta el articulo vendido__
 Se arrastra al lienzo, el visualizador llamado __matrix__, definiéndose así: Rows=(paises[salesterritorycountry]), (clientes[name full]) y (productos[englishproductname]); Values=(indicadores[quantity]),(indicadores[sales]),(indicadores[cost]) y (indicadores[margin])
 Esta matriz en la parte superior tiene las opciones de navegación desde el país, cliente llegando al producto o viceversa
 
-__1.18. Gráfico para analizar el centro y la dispersión de la venta por países, de acuerdo al numero de hijos de los clientes__
+__4.3. Gráfico para analizar el centro y la dispersión de la venta por países, de acuerdo al numero de hijos de los clientes__
 Se arrastra al lienzo, el visualizador llamado __box and whisker__, definiéndose así: Axis=(paises[salesterritorycountry]) ; Axis Category I=(clientes[totalchildren]) y Values=(indicadores[ventas]) 
 
 
