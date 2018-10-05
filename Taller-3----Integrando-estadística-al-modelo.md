@@ -8,7 +8,7 @@ Modelamiento en __R__ para evaluar el comportamiento de las ventas
 
 ***
 
-##1.MODELO DE CORRELACION
+## 1.MODELO DE CORRELACION
 
 ![](https://github.com/masdatascience/R/blob/master/Imagenes/PBI/Correlacion_Taller_3.PNG?raw=true)
 *Nota:* Antes de iniciar este punto es necesario que instale en la consola de R  , la librería __corrplot__ . En el siguiente tutorial se realizará la instalación por RStudio ya que estan mas familiarizados con esta herramienta
@@ -31,7 +31,7 @@ De acuerdo al resultado obtenido de forma visual, se procede a evaluar el compor
 
 ***
 
-##2.MODELO DE ARBOLES DE DECISIÓN 
+## 2.MODELO DE ARBOLES DE DECISIÓN 
 
 ![](https://github.com/masdatascience/R/blob/master/Imagenes/PBI/Arboles_decision_Taller_3.PNG?raw=true)
 
@@ -51,7 +51,9 @@ __2.4. Análisis del Reporte__
 De acuerdo al resultado obtenido de forma visual, se procede a evaluar el comportamiento y la distribución gráfica de las cuatro métricas, donde se pretende definir la agrupación de los mejores clientes principalmente, por sus ingresos anuales y su estado civil, data que se puede tomar a nivel porcentual
 
 
-##3.MODELO DE CLUSTER KMEANS 
+***
+
+## 3.MODELO DE CLUSTER KMEANS 
 
 ![](https://github.com/masdatascience/R/blob/master/Imagenes/PBI/Kluster_Taller_3.PNG?raw=true)
 
