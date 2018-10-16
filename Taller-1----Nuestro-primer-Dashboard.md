@@ -6,8 +6,8 @@ Creando nuestro primer Dashboard
 
 __1.1. Ejecutar Sql Server Management Studio__ 
 
-La conexión es a: __masdatascience.database.windows.net__ el usuario de la bd: __lectura__  la contraseña es: __Uuxwp7Mcxo7Khy?__
-El data warehouse que usaremos es: __dwh2014bac__  
+La conexión es a: __masds.database.windows.net__ el usuario de la bd: __consulta__  la contraseña es: __11Colombia?__
+El data warehouse que usaremos es: __DWH__  
 
 __1.2. Reconocimiento base de datos__
 
