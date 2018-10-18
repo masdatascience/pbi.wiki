@@ -89,3 +89,5 @@ Se arrastra al lienzo, el visualizador llamado __box and whisker__, definiéndos
 
 
 *Nota: Cada visualizador permite configurar sus fuentes, sus formatos y sus colores, en la pestaña llamada __Formato__*
+
+Pueden acceder a un modelo de referencia en la siguiente dirección https://goo.gl/WY6phY , el objetivo es que quede mucho mejor al que revisan. Los datos pueden cambiar ya que las bases de datos que ustedes utilizan se han incrementando los datos para efectos del taller. 
