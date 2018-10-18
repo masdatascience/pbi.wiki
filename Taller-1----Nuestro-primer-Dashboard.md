@@ -65,7 +65,7 @@ Se genera una nueva pestaña para visualizar el detalle de los clientes
 
 __3.6. Crear una tabla en la nueva pestaña "detalle"__
 
-Crear una tabla con todas las caracteristicas demograficas del cliente, incluido su nombre y el monto de la venta (DimCustomer[Names Full],[Gender],[MaritalStatus],[YearlyIncome],[TotalChildren],[SpanishEducation],[SpanishOcupation],[ModelName],[SalesAmount])
+Crear una tabla con todas las caracteristicas demograficas del cliente, incluido su nombre y el monto de la venta (DimCustomer[Names Full] (concatenando los campos Fist Name y Last Name),[Gender],[MaritalStatus],[YearlyIncome],[TotalChildren],[SpanishEducation],[SpanishOcupation],[Middlename],[SalesAmount])
 
 __3.7. Exportar la tabla anterior__
 
