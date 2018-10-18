@@ -30,11 +30,11 @@ Seleccionar fuente de datos y conectarse, se obtienen las tablas requeridas (des
 __2.2. ¿Donde quedaron las tablas que cargue?__
 
 Estas se puede visualizar al lado derecho, en campos, con base en estas se generará toda la información.
-Como todo no es magia, a la izquierda se encuentra una opción de relaciones donde se pueden identificar como Power BI entendio la relación de los campos y genero unas estrellas de información, por ejemplo visualice: DimCustomer, DimProduct, DimPromotion, DimSalesTerritory, FacInternetSales__
+Como todo no es magia, a la izquierda se encuentra una opción de relaciones donde se pueden identificar como Power BI entendio la relación de los campos y genero unas estrellas de información, por ejemplo visualice: __DimCustomer, DimProduct, DimPromotion, DimSalesTerritory, FacInternetSales__
 
 __2.3. ¿Que objetos graficos tengo?__
 
-A la derecha se puede visualizar los visuar  los objetos de visualización, los cuales  son el apoyo técnico y funcional para la elaboración de los reportes__
+A la derecha se puede visualizar los  objetos de visualización, los cuales  son el apoyo técnico y funcional para la elaboración de los reportes
 
 
 
@@ -56,7 +56,7 @@ Crear una Tabla donde se visualicen las cantidades vendidas (FacInternetSales[Or
 
 __3.4. Crear un Filtro__
 
-Crearle a la consulta anterior un filtro por los tipos de promociones existentes (Dimpromotion[EnglishPromotionName])__
+Crearle a la consulta anterior un filtro por los tipos de promociones existentes __(Dimpromotion[EnglishPromotionName])__
 
 
 __3.5  Crear una pestaña__
@@ -69,12 +69,14 @@ Crear una tabla con todas las caracteristicas demograficas del cliente, incluido
 
 __3.7. Exportar la tabla anterior__
 
+Esto se realiza, seleccionando la matriz o tabla , en la esquina superior derecha , la opción ..., una vez alli escoja la opción exportar datos .
+
 __3.8. Crear filtro de Países__
 
-Crear un objeto de filtro de paises, usando el campo DimSalesTerritory[SalesTerritoryCountry]
+Crear un objeto de filtro de países, usando el campo DimSalesTerritory[SalesTerritoryCountry]
 
 
 ***
 
 
-*Recomendación: el archivo exportado guardelo, ya que se usará como insumo para análisis a nivel de minería, este archivo desde un pbix nuevo se importa y quedará visible como una tabla de consulta*  
+*Recomendación: el archivo exportado guárdelo, ya que se usará como insumo para análisis a nivel de minería, este archivo desde un pbix nuevo se importa y quedará visible como una tabla de consulta*  
