@@ -38,7 +38,7 @@ Margen se define como un decimal, misma ruta, se selecciona __porcentaje__ y se 
 
 
 __2.1. Filtro de Promociones__ 
-En modo diseño, se arrastra el visualizador __Slicer__ al lienzo en blanco, luego de la tabla de Promociones, se arrastra el campo llamado __nombre promoción en ingles__, a la opción celda de los parámetros que se encuentran en la parte inferior de los visualizadores
+En modo diseño, se arrastra el visualizador __Slicer/Segmentación de datos__ al lienzo en blanco, luego de la tabla de Promociones, se arrastra el campo llamado __nombre promoción en ingles__, a la opción celda de los parámetros que se encuentran en la parte inferior de los visualizadores
 
 __2.2. Filtro de Años__
 Mismo proceso anterior con el __Slicer__, el campo que se arrastra es el de la __fecha de la orden__ de la tabla Ventas __(Ventas[orderdate])__
