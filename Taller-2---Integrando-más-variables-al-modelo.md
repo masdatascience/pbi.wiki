@@ -17,7 +17,8 @@ __1.3. Integrar el nombre y el apellido del cliente__
 Para esto se ingresa a la opción de edición de consultas, se da clic en la tabla de los clientes que se encuentra en el listado de la parte izquierda, luego de los datos que se visualicen se resaltan las columnas correspondientes a __Primer Nombre__ y __Apellido__, luego se da clic en la parte superior en __Agregar Columnas__, para finalizar clic en __Mezclar columnas__. De esta forma se observa una columna al final con los valores integrados. Para que los cambios se guarden, se debe dar clic en __inicio__ luego en __Cerrar y Aplicar__; de esta forma la columna queda lista para usarse en la construcción de los reportes
 
 __1.4. Creación de tabla Indicadores__
-Esta se crea dando clic en __Modelando__ luego clic en __Agregar Tabla__, esta tabla se visualizará en modo diseño, en la parte derecha, con las tablas previamente cargadas, su objetivo es tener almacenadas las formulaciones requeridas
+Esta se crea dando clic en __Modelando__ luego clic en __Agregar Tabla__, esta tabla se visualizará en modo diseño, en la parte derecha, con las tablas previamente cargadas, su objetivo es tener almacenadas las formulaciones requeridas.
+O lo puede hacer directamente con DAX que sea Indicadores = DISTINCT(Clientes[CustomerKey])
 
 __1.5. Creación de formulas__ 
 Para sumar las cantidades vendidas, se da clic derecho sobre la tabla Indicadores y clic en __nueva métrica__, aquí se coloca como nombre __quantity__ y su operación es __sum(Ventas[OrderQuantity])__, enter
