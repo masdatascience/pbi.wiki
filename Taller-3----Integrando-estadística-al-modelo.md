@@ -27,12 +27,12 @@ Se arrastra al lienzo el visualizador llamado __R Script Visual__, se parametriz
 
 *Código R*
 
-* _library(corrplot,lib.loc="ubicacion completa de instalacion ")_
-* _library(corrgram,lib.loc="C:/..../R/win-library/3.5")_
-* _dataset[is.na(dataset)] <- 0_
-* _num_columnas <- sapply ( dataset , is.numeric )_
-* _correlaciones <- cor ( dataset [, num_columnas ])_
-* _corrplot ( correlaciones, method = 'color' )_
+* `library(corrplot,lib.loc="ubicacion completa de instalacion ")`
+* `library(corrgram,lib.loc="C:/..../R/win-library/3.5")`
+* `dataset[is.na(dataset)] <- 0`
+* `num_columnas <- sapply ( dataset , is.numeric )`
+* `correlaciones <- cor ( dataset [, num_columnas ])`
+* `corrplot ( correlaciones, method = 'color' )`
 
 __1.5. Analisis del Reporte__
 De acuerdo al resultado obtenido de forma visual, se procede a evaluar el comportamiento y la ubicacion gráfica de las tres metricas, donde se pretende definir que tan rentable es aplicar o no, descuentos a las ventas
@@ -58,11 +58,12 @@ Aquí se usarán las tablas previamente cargadas, básicamente se tomaran los si
 __2.3. Diseño del Reporte__
 Se arrastra al lienzo el visualizador llamado __R Script Visual__, se define de la siguiente forma: Values=(clientes[gender]), (clientes[maritalstatus]), (clientes[yearlyincome]), (ventas[salesamount]), en este orden respectivamente, inmediatamente se visualizan las cuatro métricas en el Editor de R, posteriormente se plasma la receta predefinida del código requerido para visualizar  la información para su respectivo análisis
 
-* _library(rpart,lib.loc="C:/Users/jgrijalba/Documents/R/win-library/3.5")_
-* _library(rattle,lib.loc="C:/Users/jgrijalba/Documents/R/win-library/3.5")_
-* _dataset[is.na(dataset)] <- 0_
-* _arbol  = rpart(MaritalStatus~SalesAmount + YearlyIncome+Gender,data=dataset,method = 'class')_
-* _fancyRpartPlot(arbol  , main="Análisis de árbol")_
+
+* `library(rpart,lib.loc="C:/Users/jgrijalba/Documents/R/win-library/3.5")`
+* `library(rattle,lib.loc="C:/Users/jgrijalba/Documents/R/win-library/3.5")`
+* `dataset[is.na(dataset)] <- 0_`
+* `arbol  = rpart(MaritalStatus~SalesAmount + YearlyIncome+Gender,data=dataset,method = 'class')`
+* `fancyRpartPlot(arbol  , main="Análisis de árbol")`
 
 __2.4. Análisis del Reporte__
 De acuerdo al resultado obtenido de forma visual, se procede a evaluar el comportamiento y la distribución gráfica de las cuatro métricas, donde se pretende definir la agrupación de los mejores clientes principalmente, por sus ingresos anuales y su estado civil, data que se puede tomar a nivel porcentual
@@ -89,21 +90,22 @@ En power bi, clic en la opción de __obtener datos__, clic en __text/CSV__, se u
 __3.4. Diseño del Reporte__
 Se arrastra al lienzo el visualizador llamado __R Script Visual__, se parametriza de la siguiente forma: Values=(education,ocupation,yearlyincome,orderquantity), en este orden respectivamente, inmediatamente se visualizan las tres métricas en el Editor de R, posteriormente se plasma la receta predefinida del código requerido para visualizar  la información para su respectivo análisis
 
-* _library(cluster,lib.loc="C:/Users/jgrijalba/Documents/R/win-library/3.5")_
-* _datos = dataset[2:3]_
-* _kmeans = kmeans(x = datos , centers = 5)_
-* _y_kmeans = kmeans$cluster_
-* _clusplot(dataset,_
-          _y_kmeans,_
-          _lines = 0,_
-          _shade = TRUE,_
-          _color = TRUE,_
-          _labels = 2,_
-          _plotchar = FALSE,_
-`          _span = TRUE,_`
-          `_main = paste('Agrupaciones de flores'),_`
-          `_xlab = 'YearlyIncome',_`
-          `_ylab = 'OrderQuantity')_`
+* `library(cluster,lib.loc="C:/Users/jgrijalba/Documents/R/win-library/3.5")`
+* `datos = dataset[2:3]`
+* `kmeans = kmeans(x = datos , centers = 5)`
+* `y_kmeans = kmeans$cluster`
+* `clusplot(dataset,`
+          `y_kmeans,`
+         `lines = 0,`
+         `shade = TRUE,`
+         `color = TRUE,`
+         `labels = 2,`
+         `plotchar = FALSE,`
+         `span = TRUE,`
+         `main = paste('Agrupaciones de flores'),`
+         `xlab = 'YearlyIncome',`
+         `ylab = 'OrderQuantity')`
+
 
 __3.5. Análisis del Reporte__
 De acuerdo al resultado obtenido de forma visual, se procede a evaluar el comportamiento y la distribución gráfica de las cuatro métricas, donde se pretende definir la agrupación de los mejores clientes principalmente, por sus ingresos anuales, su ocupación y nivel educativo, data que se puede tomar a nivel porcentual
