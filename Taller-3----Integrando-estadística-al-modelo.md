@@ -26,17 +26,18 @@ __1.4. Diseño del Reporte__
 Se arrastra al lienzo el visualizador llamado __R Script Visual__, se parametriza de la siguiente forma: Values=(Profit,unitPrice,Discounts), en este orden respectivamente, inmediatamente se visualizan las tres metricas en el Editor de R, posteriomente se plasma la receta predefinida del codigo requerido para visualizar ploteada la informacion para su respectivo análisis
 
 *Código R*
-library(corrplot,lib.loc="ubicacion completa de instalacion ") 
 
-library(corrgram,lib.loc="C:/..../R/win-library/3.5") 
+_library(corrplot,lib.loc="ubicacion completa de instalacion ") _
 
-dataset[is.na(dataset)] <- 0 
+_library(corrgram,lib.loc="C:/..../R/win-library/3.5") _
 
-num_columnas <- sapply ( dataset , is.numeric ) 
+_dataset[is.na(dataset)] <- 0 _
 
-correlaciones <- cor ( dataset [, num_columnas ]) 
+_num_columnas <- sapply ( dataset , is.numeric ) _
 
-corrplot ( correlaciones, method = 'color' )
+_correlaciones <- cor ( dataset [, num_columnas ]) _
+
+_corrplot ( correlaciones, method = 'color' )_
 
 __1.5. Analisis del Reporte__
 De acuerdo al resultado obtenido de forma visual, se procede a evaluar el comportamiento y la ubicacion gráfica de las tres metricas, donde se pretende definir que tan rentable es aplicar o no, descuentos a las ventas
