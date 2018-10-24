@@ -27,15 +27,15 @@ Se arrastra al lienzo el visualizador llamado __R Script Visual__, se parametriz
 
 *Código R*
 
-_library(corrplot,lib.loc="ubicacion completa de instalacion ") _
+_library(corrplot,lib.loc="ubicacion completa de instalacion ")_
 
-_library(corrgram,lib.loc="C:/..../R/win-library/3.5") _
+_library(corrgram,lib.loc="C:/..../R/win-library/3.5")_
 
-_dataset[is.na(dataset)] <- 0 _
+_dataset[is.na(dataset)] <- 0_
 
-_num_columnas <- sapply ( dataset , is.numeric ) _
+_num_columnas <- sapply ( dataset , is.numeric )_
 
-_correlaciones <- cor ( dataset [, num_columnas ]) _
+_correlaciones <- cor ( dataset [, num_columnas ])_
 
 _corrplot ( correlaciones, method = 'color' )_
 
