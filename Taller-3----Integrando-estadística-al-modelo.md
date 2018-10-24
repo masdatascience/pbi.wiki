@@ -25,9 +25,7 @@ En power bi, clic en la opcion de __obtener datos__, clic en __text/CSV__, se ub
 __1.4. Diseño del Reporte__
 Se arrastra al lienzo el visualizador llamado __R Script Visual__, se parametriza de la siguiente forma: Values=(Profit,unitPrice,Discounts), en este orden respectivamente, inmediatamente se visualizan las tres metricas en el Editor de R, posteriomente se plasma la receta predefinida del codigo requerido para visualizar ploteada la informacion para su respectivo análisis
 
-__1.5. Analisis del Reporte__
-De acuerdo al resultado obtenido de forma visual, se procede a evaluar el comportamiento y la ubicacion gráfica de las tres metricas, donde se pretende definir que tan rentable es aplicar o no, descuentos a las ventas
-
+*Código R*
 library(corrplot,lib.loc="ubicacion completa de instalacion ") 
 
 library(corrgram,lib.loc="C:/..../R/win-library/3.5") 
@@ -39,6 +37,11 @@ num_columnas <- sapply ( dataset , is.numeric )
 correlaciones <- cor ( dataset [, num_columnas ]) 
 
 corrplot ( correlaciones, method = 'color' )
+
+__1.5. Analisis del Reporte__
+De acuerdo al resultado obtenido de forma visual, se procede a evaluar el comportamiento y la ubicacion gráfica de las tres metricas, donde se pretende definir que tan rentable es aplicar o no, descuentos a las ventas
+
+
 
 
 ***
