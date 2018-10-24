@@ -1,16 +1,32 @@
-##TALLER 3: MODELAMIENTO EN R
+# TALLER 3
 
-###1.MODELO DE CORRELACION (libraryRequireInstall("corrplot"))
+*CASO DE NEGOCIO:* Mejorar la estrategia comercial con base en el análisis estadístico de la demografía de los clientes
 
-__1.1.Se facilita archivo correlation.csv, el cual es un subconjunto seleccionado de nuestra base de datos; este archivo  se debe exportar a la herramienta de diseño de reportes (power bi), para que se pueda visualizar como un objeto sobre el cual se creará el modelo con 'R'__
+Modelamiento en __R__ para evaluar el comportamiento de las ventas
 
-__1.2.Este análisis se fundamenta en la aplicación de los descuentos comerciales, para evaluar que tan rentable es aplicar descuentos o no a las ventas__
+*Nota:* Es importante validar que R  funcione correctamente, y que este debidamente configurado en su entorno Power BI.
 
-__1.3.Se seleccionan las variables sobre el visualizador de 'R', se crea el código para visualizar ploteado el modelo__
+***
 
-__1.4.Se colocan las conclusiones que permita evaluar el modelo__
+## 1.MODELO DE CORRELACION
 
-__1.5.La codificación por practicidad se puede crear en RStudio, donde se pueden ir instalando por demanda los paquetes__
+![](https://github.com/masdatascience/R/blob/master/Imagenes/PBI/Correlacion_Taller_3.PNG?raw=true)
+*Nota:* Antes de iniciar este punto es necesario que instale en la consola de R  , la librería __corrplot__ . En el siguiente tutorial se realizará la instalación por RStudio ya que estan mas familiarizados con esta herramienta
+
+__1.1. Instalación de librerías desde RStudio__
+El modelamiento de Correlacion requiere principalmente de una libreria, la cual se instala desde __R__, allí se ubica una ventana en la parte inferior derecha, donde se da clic en __Packages__ luego clic en __Install__, en la ventana flotante se digita la librería __corrplot__, posteriormente clic en __install__ y se visualiza el proceso de instalación en la ventana de __console__ del costado izquierdo
+
+__1.2. Fuente de datos__
+Asi como se realizó en el taller uno, se exporta un archivo .csv desde una tabla creada en power bi, esta tabla requiere la siguiente información parametrizada en el siguiente orden:  Values=(clientes[name full]), (clientes[gender]), (clientes[maritalstatus]), (clientes[totalchildren]), (clientes[yearlyincome]), (ventas[unitprice]), (ventas:sum[discounts]), (profit:[sales]-[cost])
+
+__1.3. Importacion de datos__
+En power bi, clic en la opcion de __obtener datos__, clic en __text/CSV__, se ubica el archivo en la ruta donde se haya guardado y clic en __cargar__; de esta forma ya se tiene en formato tabla los datos requeridos y que se pueden visualizar al costado derecho de la herramienta
+
+__1.4. Diseño del Reporte__
+Se arrastra al lienzo el visualizador llamado __R Script Visual__, se parametriza de la siguiente forma: Values=(Profit,unitPrice,Discounts), en este orden respectivamente, inmediatamente se visualizan las tres metricas en el Editor de R, posteriomente se plasma la receta predefinida del codigo requerido para visualizar ploteada la informacion para su respectivo análisis
+
+__1.5. Analisis del Reporte__
+De acuerdo al resultado obtenido de forma visual, se procede a evaluar el comportamiento y la ubicacion gráfica de las tres metricas, donde se pretende definir que tan rentable es aplicar o no, descuentos a las ventas
 
 library(corrplot,lib.loc="ubicacion completa de instalacion ") 
 
@@ -25,29 +41,51 @@ correlaciones <- cor ( dataset [, num_columnas ])
 corrplot ( correlaciones, method = 'color' )
 
 
+***
+
+## 2.MODELO DE ARBOLES DE DECISIÓN 
+
+![](https://github.com/masdatascience/R/blob/master/Imagenes/PBI/Arboles_decision_Taller_3.PNG?raw=true)
+
+*Nota:* Antes de iniciar este punto es necesario que instale en la consola de R  , la librería __rpart, rpart.plot y ColorBrewer__ . En el siguiente tutorial se realizará la instalación por RStudio ya que estan mas familiarizados con esta herramienta
+
+__2.1. Instalación de librerías__
+El modelamiento de Correlación requiere principalmente de una librería, la cual se instala desde __RStudio__, allí se ubica una ventana en la parte inferior derecha, donde se da clic en __Packages__ luego clic en __Install__, en la ventana flotante se digita la librería __rpart__, posteriormente clic en __install__ y se visualiza el proceso de instalación en la ventana de __console__ del costado izquierdo.
+Este proceso se repite para las librerias: __rpart.plot__ y __RColorBrewer__
+
+__2.2. Fuente de datos__
+Aquí se usarán las tablas previamente cargadas, básicamente se tomaran los siguientes campos: (clientes[gender]), (clientes[maritalstatus]), (clientes[yearlyincome]), (ventas[salesamount])
+
+__2.3. Diseño del Reporte__
+Se arrastra al lienzo el visualizador llamado __R Script Visual__, se define de la siguiente forma: Values=(clientes[gender]), (clientes[maritalstatus]), (clientes[yearlyincome]), (ventas[salesamount]), en este orden respectivamente, inmediatamente se visualizan las cuatro métricas en el Editor de R, posteriormente se plasma la receta predefinida del código requerido para visualizar  la información para su respectivo análisis
+
+__2.4. Análisis del Reporte__
+De acuerdo al resultado obtenido de forma visual, se procede a evaluar el comportamiento y la distribución gráfica de las cuatro métricas, donde se pretende definir la agrupación de los mejores clientes principalmente, por sus ingresos anuales y su estado civil, data que se puede tomar a nivel porcentual
 
 
+***
 
-###2.MODELO DE ARBOLES DE DECISION (libraryRequireInstall("rpart"),("rpart.plot"),("RColorBrewer"))
+## 3.MODELO DE CLUSTER KMEANS 
 
-__2.1.Se facilita archivo decision_tree.csv, el cual es un subconjunto seleccionado de nuestra base de datos; este archivo  se debe exportar a la herramienta de diseño de reportes (power bi), para que se pueda visualizar como un objeto sobre el cual se creará el modelo con 'R'__
+![](https://github.com/masdatascience/R/blob/master/Imagenes/PBI/Kluster_Taller_3.PNG?raw=true)
 
-__2.2.Este análisis se fundamenta en la rentabilidad aplicada de acuerdo al estado civil de los clientes y sus preferencias por articulos__
+*Nota:* Antes de iniciar este punto es necesario que instale en la consola de R  , la librería __nloptr, seriation, NbClust, cluster, car, fpc, mclust, apcluster y vegan . En el siguiente tutorial se realizará la instalación por RStudio ya que están mas familiarizados con esta herramienta
 
-__2.3.Se seleccionan las variables sobre el visualizador de 'R', se crea el código para visualizar ploteado el modelo__
+__3.1. Instalación de librerías__
+El modelo de Correlación requiere principalmente de una librería, la cual se instala desde __RStudio__, allí se ubica una ventana en la parte inferior derecha, donde se da clic en __Packages__ luego clic en __Install__, en la ventana flotante se digita la libreria __nloptr__, posteriormente clic en __install__ y se visualiza el proceso de instalación en la ventana de __console__ del costado izquierdo.
+Este proceso se repite para las librerías: __seriation__, __NbClust__, __cluster__, __car__, __scales__, __fpc__, __mclust__, __apcluster__, __vegan__
 
-__2.4.Se colocan las conclusiones que permita evaluar el modelo__
+__3.2. Fuente de datos__
+Así como se realizó en el taller uno, se exporta un archivo .csv desde una tabla creada en power bi, esta tabla requiere la siguiente información parametrizada en el siguiente orden:  Values=(clientes[educationocupation]), (clientes[gender]), (clientes[maritalstatus]), (clientes[spanisheducation]), (clientes[yearlyincome]), (ventas[orderquantity])
 
+__3.3. Importar los datos__
+En power bi, clic en la opción de __obtener datos__, clic en __text/CSV__, se ubica el archivo en la ruta donde se haya guardado y clic en __cargar__; de esta forma ya se tiene en formato tabla los datos requeridos y que se pueden visualizar al costado derecho de la herramienta
 
-###.MODELO DE CLUSTER KMEANS (libraryRequireInstall("nloptr"),("seriation"),("NbClust"),("cluster"),("car"),("scales"),("fpc"),("mclust"),("apcluster"),("vegan"))
+__3.4. Diseño del Reporte__
+Se arrastra al lienzo el visualizador llamado __R Script Visual__, se parametriza de la siguiente forma: Values=(education,ocupation,yearlyincome,orderquantity), en este orden respectivamente, inmediatamente se visualizan las tres métricas en el Editor de R, posteriormente se plasma la receta predefinida del código requerido para visualizar  la información para su respectivo análisis
 
-__3.1.Se facilita archivo cluster_kmeans.csv, el cual es un subconjunto seleccionado de nuestra base de datos; este archivo  se debe exportar a la herramienta de diseño de reportes (power bi), para que se pueda visualizar como un objeto sobre el cual se creará el modelo con 'R'__
+__3.5. Análisis del Reporte__
+De acuerdo al resultado obtenido de forma visual, se procede a evaluar el comportamiento y la distribución gráfica de las cuatro métricas, donde se pretende definir la agrupación de los mejores clientes principalmente, por sus ingresos anuales, su ocupación y nivel educativo, data que se puede tomar a nivel porcentual
 
-__3.2.Este análisis se fundamenta en la concentración de los clientes por su nivel educativo, su ocupacion, sus ingresos anuales y la cantidad de accesorios que adquieren__
-
-__3.3.Se seleccionan las variables sobre el visualizador de 'R', se crea el código para visualizar ploteado el modelo__
-
-__3.4.Se colocan las conclusiones que permita evaluar el modelo__
-
-*Taller finalizado*
+*Nota: Cada visualizador permite configurar sus fuentes, sus formatos y sus colores, en la pestaña __Formato__*
 
