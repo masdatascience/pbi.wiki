@@ -20,8 +20,8 @@ En power bi, clic en la opcion de __obtener datos__, clic en __text/CSV__, se ub
 __1.4.Diseño del Reporte__
 Se arrastra al lienzo el visualizador llamado __R Script Visual__, se parametriza de la siguiente forma: Values=(Profit,unitPrice,Discounts), en este orden respectivamente, inmediatamente se visualizan las tres metricas en el Editor de R, posteriomente se plasma la receta predefinida del codigo requerido para visualizar ploteada la informacion para su respectivo análisis
 
-library(corrplot,lib.loc="C:/Users/jgrijalba/Documents/R/win-library/3.5")
-library(corrgram,lib.loc="C:/Users/jgrijalba/Documents/R/win-library/3.5")
+library(corrplot,lib.loc="ubicacion completa de instalacion ")
+library(corrgram,lib.loc="C:/..../R/win-library/3.5")
 dataset[is.na(dataset)] <- 0
 num_columnas <-  sapply ( dataset ,  is.numeric ) 
 correlaciones <- cor ( dataset [, num_columnas ])
